@@ -11,7 +11,7 @@ window.HIDEANDRUN = {
   // Leave empty to hide that line.
   updateSite: "https://crust4real.github.io/hide-and-run-updates",
 
-  build: 14,
+  build: 15,
   made:  "20 December 2026",
   size:  "402 MB"
 };
