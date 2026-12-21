@@ -145,8 +145,9 @@
        actually changed — usually a couple of megabytes, not another 400.</p>
 
     <div class="grid3">
-      <div class="card"><span class="tag t-mint">ONE TIME</span><h3>Point it at the updates</h3>
-        <p id="upd-where">Press <b>UPDATE FROM</b> on the menu and type in the address. It remembers it.</p></div>
+      <div class="card"><span class="tag t-mint">NOTHING TO SET UP</span><h3>It knows where to look</h3>
+        <p id="upd-where">The address is built in. A copy from before build 11 needs it typing
+           once under <b>UPDATE FROM</b>.</p></div>
       <div class="card"><span class="tag t-mint">EVERY TIME</span><h3>It checks on its own</h3>
         <p>Open the menu and it has already looked. If there's something new it tells you how big it is.</p></div>
       <div class="card"><span class="tag t-mint">ONE CLICK</span><h3>Get it, restart, done</h3>
@@ -198,8 +199,9 @@
 
   if (c.updateSite) {
     document.getElementById('upd-where').innerHTML =
-      'Press <b>UPDATE FROM</b> on the menu and type in <code class="sm">' +
-      c.updateSite.replace(/[<>&]/g, '') + '</code>. It remembers it.';
+      'The address is built in. A copy from before build 11 needs this typing once ' +
+      'under <b>UPDATE FROM</b>: <code class="sm">' +
+      c.updateSite.replace(/[<>&]/g, '') + '</code>';
   }
 })();
 </script>
