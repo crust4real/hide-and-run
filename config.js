@@ -9,7 +9,7 @@ window.HIDEANDRUN = {
 
   // Where the HideAndRun_Update folder lives, for in-game updates.
   // Leave empty to hide that line.
-  updateSite: "",
+  updateSite: "https://crust4real.github.io/hide-and-run-updates",
 
   build: 10,
   made:  "20 December 2026",
