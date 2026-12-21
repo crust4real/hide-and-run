@@ -5,7 +5,7 @@
 window.HIDEANDRUN = {
 
   // Where HideAndRun_Win64.zip lives. Leave empty and the button says so.
-  download: "",
+  download: "https://github.com/crust4real/hide-and-run/releases/latest/download/HideAndRun_Win64.zip",
 
   // Where the HideAndRun_Update folder lives, for in-game updates.
   // Leave empty to hide that line.
