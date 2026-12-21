@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hide and Run — beta</title>
+<meta name="claude:search" content="The download page for Hide and Run, a free Windows beta: a first-person hide-and-seek game set in a three-storey hospital where players hunt for three keycards while one of them turns into a monster. The page has a big download button, screenshots of the corridors, wards and wardrobe, controls, system requirements and beta notes. A dark landing page for an indie game, like an itch.io page.">
+<meta name="description" content="A hospital you have to leave. Find three keycards, keep away from the monster. Free Windows beta.">
+<meta property="og:title" content="Hide and Run — beta">
+<meta property="og:description" content="A hospital you have to leave. Three keycards, 121 batteries, hidden somewhere new every game.">
+<meta property="og:image" content="shots/corridor.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="mark"><img src="favicon.svg" alt="">HIDE AND RUN</div>
+    <nav class="nav">
+      <a href="#game">The game</a>
+      <a href="#shots">Screenshots</a>
+      <a href="#start">Getting started</a>
+      <a href="#updates">Updates</a>
+      <a href="#known">Beta notes</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-bg"><img src="shots/corridor.jpg" alt=""></div>
+  <div class="wrap hero-in">
+    <span class="badge"><i class="dot"></i>OPEN BETA &nbsp;·&nbsp; BUILD <span id="b1">10</span></span>
+    <h1>HIDE<br>AND RUN</h1>
+    <p class="kicker">A hospital you have to leave. Three keycards, 121 batteries,
+       <b>hidden somewhere new every game</b> — and one of you is not trying to get out.</p>
+
+    <div class="cta">
+      <a class="btn btn-main" id="dl" href="#">Download for Windows</a>
+      <a class="btn btn-ghost" href="#start">How to play</a>
+      <span class="meta" id="dlmeta"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ------------------------------------------------------------- the game -->
+<section id="game">
+  <div class="wrap">
+    <h2>What you're getting into</h2>
+    <p class="lede">A three-storey hospital, 130 rooms, 212 doors that actually open.
+       Play it alone and it's a building to pick apart. Play it with friends and
+       one of you turns.</p>
+
+    <div class="grid3">
+      <div class="card">
+        <span class="tag t-blue">THE KEYCARDS</span>
+        <h3>Blue, amber, red</h3>
+        <p>One per floor, and each one opens that floor's locked rooms. Nothing sits
+           in the same place twice — every round hides them somewhere new.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-red">THE MONSTER</span>
+        <h3>Somebody turns</h3>
+        <p>After a head start, one player goes red and comes looking. Get caught and
+           you're one of them — and locked doors don't stop a monster for long.</p>
+      </div>
+      <div class="card">
+        <span class="tag t-mint">THE WARDROBE</span>
+        <h3>Nobody dressed like you</h3>
+        <p>Forty hats, jackets, trousers and boots, each one any colour you like.
+           Win a round and you earn another piece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- shots -->
+<section id="shots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <p class="lede">All from the build you're downloading.</p>
+    <div class="shots">
+      <div class="shot s-wide"><img src="shots/menu.jpg" alt="The start menu, with games on your network listed"><span>GAMES ON YOUR NETWORK, LISTED</span></div>
+      <div class="shot s-third"><img src="shots/player.jpg" alt="A player in a crown and green jacket"><span>HIDE — 7 SECONDS</span></div>
+      <div class="shot s-half"><img src="shots/ward.jpg" alt="A hospital ward with curtains and a battery to pick up"><span>THE WARDS</span></div>
+      <div class="shot s-half"><img src="shots/wardrobe.jpg" alt="The wardrobe screen with colour sliders"><span>ANY COLOUR YOU LIKE</span></div>
+      <div class="shot s-half"><img src="shots/reception.jpg" alt="The hospital reception desk"><span>RECEPTION</span></div>
+      <div class="shot s-half"><img src="shots/corridor.jpg" alt="A corridor with a locked door"><span>LOCKED — NEEDS THE BLUE KEYCARD</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- start -->
+<section id="start">
+  <div class="wrap">
+    <h2>Getting started</h2>
+    <p class="lede">No installer, nothing to set up. Unzip it and it runs.</p>
+
+    <div class="grid2">
+      <div>
+        <ol class="steps">
+          <li><b>Download and unzip</b><span>Anywhere you like. You'll get a folder called <code class="sm">HideAndRun</code>.</span></li>
+          <li><b>Run LabFPS.exe</b><span>Windows will warn you it doesn't recognise it — see the note below.</span></li>
+          <li><b>Play alone, or host</b><span>HOST A GAME puts you on the list. Everyone else on the same network just clicks your name.</span></li>
+          <li><b>Somewhere else?</b><span>Type the host's address into the box at the bottom of the menu instead.</span></li>
+        </ol>
+
+        <div class="note" style="margin-top:18px">
+          <b>About that Windows warning.</b> This is a beta put together by one person,
+          so it isn't code-signed. Windows shows a blue "Windows protected your PC" box.
+          Click <b>More info</b>, then <b>Run anyway</b>. It only asks the first time.
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom:16px">Controls</h3>
+        <table class="keys">
+          <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>move</td></tr>
+          <tr><td>Mouse</td><td>look around</td></tr>
+          <tr><td><kbd>Space</kbd></td><td>jump</td></tr>
+          <tr><td><kbd>E</kbd></td><td>open doors, pick things up</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td>quit</td></tr>
+        </table>
+
+        <h3 style="margin:28px 0 16px">What it needs</h3>
+        <table class="keys">
+          <tr><td>Windows</td><td>10 or 11, 64-bit</td></tr>
+          <tr><td>Graphics</td><td>anything DirectX 12 from the last few years</td></tr>
+          <tr><td>Disk</td><td>about 1 GB once unzipped</td></tr>
+          <tr><td>Multiplayer</td><td>same network, or the host's address</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------------------------- updates -->
+<section id="updates">
+  <div class="wrap">
+    <h2>You only download this once</h2>
+    <p class="lede">The game updates itself. There's a strip along the bottom of the
+       menu that tells you when there's a newer build, and gets only the parts that
+       actually changed — usually a couple of megabytes, not another 400.</p>
+
+    <div class="grid3">
+      <div class="card"><span class="tag t-mint">ONE TIME</span><h3>Point it at the updates</h3>
+        <p id="upd-where">Press <b>UPDATE FROM</b> on the menu and type in the address. It remembers it.</p></div>
+      <div class="card"><span class="tag t-mint">EVERY TIME</span><h3>It checks on its own</h3>
+        <p>Open the menu and it has already looked. If there's something new it tells you how big it is.</p></div>
+      <div class="card"><span class="tag t-mint">ONE CLICK</span><h3>Get it, restart, done</h3>
+        <p>It swaps the changed files and restarts itself. Your wardrobe and settings stay put.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------------------------------------------------------- known -->
+<section id="known">
+  <div class="wrap">
+    <h2>Beta notes</h2>
+    <p class="lede">Things worth knowing before you tell me they're broken.</p>
+    <div class="grid2">
+      <div class="card"><h3>There's no sound</h3><p>None at all, yet. You're hunting in silence.</p></div>
+      <div class="card"><h3>Windows only for now</h3><p>A Mac build needs an actual Mac to compile on. The code is ready for it.</p></div>
+      <div class="card"><h3>Two players minimum for the hunt</h3><p>On your own it's a keycard run — find all three and you've won the round.</p></div>
+      <div class="card"><h3>It's a debug build</h3><p>Bigger and slower than it needs to be, so the logs are useful while it's being tested.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Hide and Run — build <b id="b2">10</b>, <span id="made">20 December 2026</span></span>
+    <span>Found something odd? Tell me what you were doing when it happened.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var c = window.HIDEANDRUN || {};
+  var dl = document.getElementById('dl');
+  var meta = document.getElementById('dlmeta');
+
+  document.getElementById('b1').textContent = c.build;
+  document.getElementById('b2').textContent = c.build;
+  document.getElementById('made').textContent = c.made;
+
+  if (c.download) {
+    dl.href = c.download;
+    meta.innerHTML = '<b>' + c.size + '</b> &nbsp;·&nbsp; zip, no installer &nbsp;·&nbsp; build ' + c.build;
+  } else {
+    dl.classList.add('off');
+    dl.textContent = 'Download link not set yet';
+    dl.removeAttribute('href');
+    meta.innerHTML = 'Put the link to the zip in <code class="sm">config.js</code> and this button works.';
+  }
+
+  if (c.updateSite) {
+    document.getElementById('upd-where').innerHTML =
+      'Press <b>UPDATE FROM</b> on the menu and type in <code class="sm">' +
+      c.updateSite.replace(/[<>&]/g, '') + '</code>. It remembers it.';
+  }
+})();
+</script>
+</body>
+</html>
